@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>EcoFuture Youth</title>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+  <style>
+    :root{--green-900:#0f3d2e;--green-700:#15803d;--green-500:#22c55e;--green-300:#86efac;--bg:#f8fffb;--white:#fff;--text:#1f2937;--muted:#6b7280;--shadow:0 10px 30px rgba(15,61,46,.08);--radius:22px}
+    [data-theme="dark"]{--bg:#0b1f18;--white:#0f2a22;--text:#e5e7eb;--muted:#9ca3af;--shadow:0 10px 30px rgba(0,0,0,.35)}
+    [data-theme="dark"] .card{background:linear-gradient(135deg,#163528,#1d4735);color:#e5e7eb}
+    [data-theme="dark"] .card h3{color:#86efac}
+    *{margin:0;padding:0;box-sizing:border-box;scroll-behavior:smooth} body{font-family:'Poppins',sans-serif;background:var(--bg);color:var(--text);line-height:1.7}
+    header{min-height:100vh;background:linear-gradient(rgba(8,32,24,.62),rgba(8,32,24,.62)),url('https://images.unsplash.com/photo-1498925008800-019c7a3f5c9e?auto=format&fit=crop&w=1600&q=80') center/cover;display:flex;flex-direction:column;justify-content:center;align-items:center;text-align:center;color:#fff;padding:20px}
+    .hero-badge{background:rgba(255,255,255,.12);border:1px solid rgba(255,255,255,.2);backdrop-filter:blur(8px);padding:10px 18px;border-radius:999px;margin-bottom:20px}.hero-actions{display:flex;gap:14px;flex-wrap:wrap;justify-content:center}
+    header h1{font-size:clamp(2.8rem,7vw,5rem);max-width:900px} header p{max-width:760px;margin:20px 0 30px}
+    .btn{display:inline-block;padding:14px 28px;border-radius:999px;text-decoration:none;font-weight:600;transition:.3s;border:none;cursor:pointer}.btn-primary{background:var(--green-500);color:#fff}.btn-secondary{background:rgba(255,255,255,.08);border:1px solid rgba(255,255,255,.35);color:#fff}.btn:hover{transform:translateY(-3px)}
+    nav{position:sticky;top:0;z-index:1000;background:rgba(15,61,46,.92);backdrop-filter:blur(12px);display:flex;justify-content:center;gap:28px;padding:16px}.nav-link{color:#fff;text-decoration:none;position:relative}.nav-link.active,.nav-link:hover{color:var(--green-300)}.nav-link.active::after{content:'';position:absolute;bottom:-6px;left:0;width:100%;height:3px;background:var(--green-300)}
+    .theme-toggle,#topBtn{position:fixed;bottom:20px;border:none;color:#fff;cursor:pointer;box-shadow:var(--shadow)} .theme-toggle{right:20px;background:var(--green-500);width:50px;height:50px;border-radius:50%} #topBtn{left:20px;background:var(--green-700);padding:12px 16px;border-radius:12px;display:none}
+    .container{width:min(92%,1150px);margin:60px auto} section{background:var(--white);margin-bottom:30px;padding:38px;border-radius:var(--radius);box-shadow:var(--shadow);opacity:0;transform:translateY(20px);transition:.6s} section.visible{opacity:1;transform:translateY(0)}
+    .section-head{display:flex;justify-content:space-between;flex-wrap:wrap;margin-bottom:20px}.eyebrow{color:var(--green-500);font-size:.9rem;font-weight:600;text-transform:uppercase}.grid,.stats,.gallery{display:grid;gap:20px}.grid{grid-template-columns:repeat(auto-fit,minmax(250px,1fr))}.stats{grid-template-columns:repeat(auto-fit,minmax(180px,1fr))}.gallery{grid-template-columns:repeat(auto-fit,minmax(220px,1fr))}
+    .card,.stat-box,.gallery img,form{border-radius:18px}.card{background:linear-gradient(135deg,#f0fdf4,#dcfce7);padding:24px;color:#14532d}.stat-box{background:linear-gradient(135deg,var(--green-900),#14532d);color:#fff;padding:28px;text-align:center}.gallery img{width:100%;height:220px;object-fit:cover}.cta{background:linear-gradient(135deg,var(--green-900),var(--green-700));color:#fff;text-align:center}
+    form{display:grid;gap:15px;margin-top:20px} input,textarea{padding:14px;border:1px solid #d1d5db;border-radius:12px;background:var(--bg);color:var(--text)} footer{text-align:center;padding:30px;background:var(--green-900);color:#fff}
+    .modal{position:fixed;inset:0;background:rgba(0,0,0,.5);display:none;align-items:center;justify-content:center}.modal-content{background:var(--white);padding:30px;border-radius:20px;max-width:420px;width:90%;text-align:center}
+  </style>
+</head>
+<body>
+<header><div class="hero-badge">Youth Environmental Organisation</div><h1>🌍 Building a Cleaner Future</h1><p>Empowering young people to fight plastic pollution and protect the planet.</p><div class="hero-actions"><a href="#about" class="btn btn-primary">Explore</a><button class="btn btn-secondary" onclick="openModal()">Join</button></div></header>
+<nav><a href="#about" class="nav-link active">About</a><a href="#mission" class="nav-link">Mission</a><a href="#goals" class="nav-link">Goals</a><a href="#achievements" class="nav-link">Achievements</a><a href="#contact" class="nav-link">Contact</a></nav>
+<div class="container">
+<section id="about"><div class="section-head"><div><div class="eyebrow">About</div><h2>Who We Are</h2></div></div><p>EcoFuture Youth is a youth-led organisation focused on reducing plastic pollution and inspiring sustainable action.</p></section>
+<section id="mission"><div class="section-head"><div><div class="eyebrow">Mission</div><h2>Our Mission</h2></div></div><p>Mobilise youth to create real environmental impact.</p></section>
+<section id="goals"><div class="section-head"><div><div class="eyebrow">Goals</div><h2>What We Do</h2></div></div><div class="grid"><div class="card"><h3>♻ Reduce</h3></div><div class="card"><h3>📚 Educate</h3></div><div class="card"><h3>🌊 Clean</h3></div><div class="card"><h3>💡 Innovate</h3></div></div></section>
+<section id="achievements"><div class="section-head"><div><div class="eyebrow">Impact</div><h2>Achievements</h2></div></div><div class="stats"><div class="stat-box"><h3 data-target="2000">0</h3><p>Bottles</p></div><div class="stat-box"><h3 data-target="20">0</h3><p>Workshops</p></div><div class="stat-box"><h3 data-target="500">0</h3><p>Youth</p></div><div class="stat-box"><h3 data-target="8">0</h3><p>Communities</p></div></div></section>
+<section><div class="section-head"><div><div class="eyebrow">Gallery</div><h2>Our Actions</h2></div></div><div class="gallery"><img src="https://images.unsplash.com/photo-1488521787991-ed7bbaae773c?auto=format&fit=crop&w=800&q=80"><img src="https://images.unsplash.com/photo-1528323273322-d81458248d40?auto=format&fit=crop&w=800&q=80"><img src="https://images.unsplash.com/photo-1532996122724-e3c354a0b15b?auto=format&fit=crop&w=800&q=80"></div></section>
+<section id="contact"><div class="section-head"><div><div class="eyebrow">Contact</div><h2>Get In Touch</h2></div></div><form onsubmit="event.preventDefault(); alert('Message sent successfully!');"><input type="text" placeholder="Name" required><input type="email" placeholder="Email" required><textarea rows="5" placeholder="Message" required></textarea><button class="btn btn-primary">Send</button></form></section>
+</div>
+<footer><p>© 2025 EcoFuture Youth</p></footer>
+<button id="topBtn">↑</button><button class="theme-toggle" onclick="toggleTheme()">🌙</button>
+<div class="modal" id="joinModal"><div class="modal-content"><h2>Join EcoFuture</h2><p>Become part of the next generation of environmental leaders.</p><br><button class="btn btn-primary" onclick="closeModal()">Let's Go</button></div></div>
+<script>
+const links=document.querySelectorAll('.nav-link');const sections=document.querySelectorAll('section');const obs=new IntersectionObserver(es=>{es.forEach(e=>{if(e.isIntersecting){links.forEach(l=>l.classList.remove('active'));let link=document.querySelector(`a[href="#${e.target.id}"]`);if(link)link.classList.add('active');e.target.classList.add('visible')}})},{threshold:.5});sections.forEach(s=>obs.observe(s));
+document.querySelectorAll('[data-target]').forEach(el=>{let done=false;new IntersectionObserver(es=>{if(es[0].isIntersecting&&!done){done=true;let t=+el.dataset.target,c=0,s=t/60,i=setInterval(()=>{c+=s;if(c>=t){el.textContent=t+'+';clearInterval(i)}else el.textContent=Math.floor(c)},20)}},{threshold:.7}).observe(el)});
+const topBtn=document.getElementById('topBtn');window.onscroll=()=>topBtn.style.display=scrollY>300?'block':'none';topBtn.onclick=()=>scrollTo({top:0,behavior:'smooth'});
+document.body.dataset.theme='light';function toggleTheme(){document.body.dataset.theme=document.body.dataset.theme==='dark'?'light':'dark'}
+function openModal(){document.getElementById('joinModal').style.display='flex'} function closeModal(){document.getElementById('joinModal').style.display='none'}
+</script>
+</body>
+</html>
+
